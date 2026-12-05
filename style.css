@@ -1,0 +1,37 @@
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+@import url('https://googleapis.com');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f4f9;
+    color: #333333;
+}
+
+/*Configurações das class*/
+
+.topo {
+    background-color: #1e1e2f;
+    color: #ffffff;
+    padding: 16px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky; /*Da poder de adesivo para a barra grudar na tela ao rolar*/
+    top: 0; /*Gruda no topo da tela*/
+}
+
+.menu a {
+    color: #ffffff;
+    text-decoration: none; /*Tira o sublinhado*/
+    margin-left: 20px;
+    font-weight: bold; /*Letras em negrito*/
+}
