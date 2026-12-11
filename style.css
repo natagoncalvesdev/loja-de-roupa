@@ -1,3 +1,13 @@
+:root {
+  --marrom: #340a0b;
+  --vermelho: #7d1a0c;
+  --bege: #a86b4c;
+  --camelo: #b39d69;
+  --claro: #e8c382;
+  --branco:#ffffff;
+}
+
+
 html {
     scroll-behavior: smooth;
 }
@@ -12,15 +22,15 @@ html {
 
 body {
     font-family: 'Roboto', sans-serif;
-    background-color: #f4f4f9;
-    color: #333333;
+    background-color: var(--branco);
+    color: var(--marrom);
 }
 
 /*Configurações das class*/
 
 .topo {
-    background-color: #1e1e2f;
-    color: #ffffff;
+    background-color: var(--marrom);
+    color: var(--branco);
     padding: 16px 32px;
     display: flex;
     justify-content: space-between;
@@ -30,8 +40,92 @@ body {
 }
 
 .menu a {
-    color: #ffffff;
+    color: var(--branco);
     text-decoration: none; /*Tira o sublinhado*/
     margin-left: 20px;
     font-weight: bold; /*Letras em negrito*/
+}
+
+.menu a:hover {
+    color:var(--claro);
+}
+
+.container {
+    max-width: 1000px; /*largura máxima no estilo do nosso projeto*/
+    margin: 0 auto; /*Centraliza a caixa bem no meio da tela*/
+    padding: 20px; /**/
+}
+
+.secao-loja {
+    margin-bottom: 50px;
+    scroll-margin-top: 80px;
+}
+
+.secao-loja h2 {
+    margin-bottom: 20px;
+    border-left: 5px solid var(--marrom);
+    padding-left: 10px;
+}
+
+.grade-produto {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.card {
+    background-color: rgba(199, 199, 196, 0.575);
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 0px 6px;
+}
+
+.card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font-size: 1.1rem; /*Deixe a letra um pouco maior que o tamanho padrão correspondente*/
+    margin-bottom: 6px; /*alivio na parte debaixo do texto*/
+}
+
+.preco-fem {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: var(--vermelho);
+    margin-bottom: 12px;
+}
+
+.preco-masc {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: blue;
+    margin-bottom: 12px;
+}
+
+.preco-inf {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: rgb(206, 98, 116);
+    margin-bottom: 12px;
+}
+
+.btn-comprar {
+    display: inline-block;
+    background-color: var(--marrom);
+    color: var(--branco);
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+}
+
+.btn-comprar:hover {
+    background-color: var(--claro);
+    cursor: pointer; /*pode ser wai, progress, help, none, not-allowed, text, vertical-text, crosshair, cell, etc...*/
 }
