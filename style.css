@@ -5,6 +5,9 @@
   --camelo: #b39d69;
   --claro: #e8c382;
   --branco:#ffffff;
+  --pink: #ce6274;
+  --verde: #006108;
+
 }
 
 
@@ -37,6 +40,7 @@ body {
     align-items: center;
     position: sticky; /*Da poder de adesivo para a barra grudar na tela ao rolar*/
     top: 0; /*Gruda no topo da tela*/
+    z-index: 1000;
 }
 
 .menu a {
@@ -87,6 +91,10 @@ body {
     object-fit: cover;
     border-radius: 6px;
     margin-bottom: 10px;
+    object-fit: cover;
+}
+.card img:hover{
+    transform: scale(1.04);
 }
 
 .card h3 {
@@ -104,18 +112,35 @@ body {
 .preco-masc {
     font-size: 1.1rem;
     font-weight: bold;
-    color: blue;
+    color: var(--marrom);
     margin-bottom: 12px;
 }
 
 .preco-inf {
     font-size: 1.1rem;
     font-weight: bold;
-    color: rgb(206, 98, 116);
+    color: pink;
     margin-bottom: 12px;
 }
 
-.btn-comprar {
+.preco-pet {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: var(--verde);
+    margin-bottom: 12px;
+}
+
+.btn-comprar-fem {
+    display: inline-block;
+    background-color: var(--vermelho);
+    color: var(--branco);
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+}
+
+.btn-comprar-masc {
     display: inline-block;
     background-color: var(--marrom);
     color: var(--branco);
@@ -125,7 +150,105 @@ body {
     font-size: 0.9rem;
 }
 
-.btn-comprar:hover {
+.btn-comprar-inf {
+    display: inline-block;
+    background-color: var(--pink);
+    color: var(--branco);
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+}
+
+.btn-comprar-pet {
+    display: inline-block;
+    background-color: var(--verde);
+    color: var(--branco);
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+}
+
+.btn-comprar-fem:hover {
     background-color: var(--claro);
     cursor: pointer; /*pode ser wai, progress, help, none, not-allowed, text, vertical-text, crosshair, cell, etc...*/
+    transform: scale(1.2);
+}
+
+.btn-comprar-masc:hover {
+    background-color: var(--claro);
+    cursor: pointer; /*pode ser wai, progress, help, none, not-allowed, text, vertical-text, crosshair, cell, etc...*/
+    transform: scale(1.2);
+}
+
+.btn-comprar-inf:hover {
+    background-color: var(--claro);
+    cursor: pointer; /*pode ser wai, progress, help, none, not-allowed, text, vertical-text, crosshair, cell, etc...*/
+    transform: scale(1.2);
+}
+
+.btn-comprar-pet:hover {
+    background-color: var(--claro);
+    cursor: pointer; /*pode ser wai, progress, help, none, not-allowed, text, vertical-text, crosshair, cell, etc...*/
+    transform: scale(1.2);
+}
+
+body {
+  background-image: url("https://img.magnific.com/free-photo/stone-texture-background_632498-979.jpg?semt=ais_hybrid&w=740&q=80");
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.back-footer {
+    background-color: var(--marrom);
+    color: var(--claro);
+    padding: 16px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+@media (max-width: 768px) {
+  .topo {
+    flex-direction: column;
+    padding: 14px 16px;
+    gap: 12px;
+  }
+
+  .menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .menu a {
+    margin-left: 0; 
+    font-size: 0.95rem;
+  }
+
+
+  .grade-produto {
+    grid-template-columns: 1fr;
+  }
+
+   .secao-loja {
+    scroll-margin-top: 100px;
+   }
+ 
+  .card img {
+    height: 500px;
+  }
+
+
+  .back-footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+    padding: 16px;
+  }
 }
